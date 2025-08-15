@@ -1,0 +1,40 @@
+body {
+    background-color: rgb(112, 194, 242);
+    margin: 0;
+    padding: 0;
+}
+
+h1{ 
+    color:rgb(255, 255, 255);
+    text-align: center;
+}
+
+.keys{
+    display: grid;
+    grid-template-columns: repeat(3, 200px); /* 5 columns, each 200px wide */
+    gap: 20px; 
+    align-items: center;   /* vertical centering */
+    justify-content: center; /* horizontal centering */
+}
+.key{
+    background-color: rgba(190, 189, 189, 0.715);
+    width: 200px;
+    height: 100px;
+    font-family: 'Arial Narrow', Arial, sans-serif;
+    font-size: 40px;
+    display: flex;              /* make it flex container */
+    text-align: center;
+    align-items: center;   /* vertical centering */
+    justify-content: center; /* horizontal centering */
+    border-radius: 25%;
+    border: 2px solid rgba(124, 144, 145, 0.582);
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3); /* Horizontal, vertical, blur, color with opacity */;
+}
+
+.key:hover, .key:active{
+    color:rgb(91, 91, 156);
+    background-color: rgb(130, 123, 123);
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+}
+
+

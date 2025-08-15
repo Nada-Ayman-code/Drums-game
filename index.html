@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JS Drum Kit 🥁</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="https://fav.farm/🔥" />
+</head>
+<body>
+
+<h1>Welcome! Let’s make some noise! 🥁</h1><br><br><br>
+  <div class="keys">
+    <button data-key="65" class="key" id="1">A: clap</button>
+    <button data-key="83" class="key"  id="2">S: hihat</button>
+    <button data-key="68" class="key" id="3">D: kick</button>
+    <button data-key="70" class="key" id="4">F: openhat</button>
+    <button data-key="71" class="key" id="5">G: boom</button>
+    <button data-key="72" class="key" id="6">H: ride</button>
+    <button data-key="74" class="key" id="7">J: snare</button>
+    <button data-key="75" class="key" id="8">K: tom</button>
+    <button data-key="76" class="key" id="9">L: tink</button>
+  </div>
+
+  <audio data-key="65" src="sounds/clap.wav" id="65"></audio>
+  <audio data-key="83" src="sounds/hihat.wav" id="83"></audio>
+  <audio data-key="68" src="sounds/kick.wav" id="68"></audio>
+  <audio data-key="70" src="sounds/openhat.wav" id="70"></audio>
+  <audio data-key="71" src="sounds/boom.wav" id="71"></audio>
+  <audio data-key="72" src="sounds/ride.wav" id="72"></audio>
+  <audio data-key="74" src="sounds/snare.wav" id="74"></audio>
+  <audio data-key="75" src="sounds/tom.wav" id="75"></audio>
+  <audio data-key="76" src="sounds/tink.wav" id="76"></audio>
+
+<script>
+  //keys
+    let A= document.getElementById("65");
+    let S= document.getElementById("83");
+    let D= document.getElementById("68");
+    let F= document.getElementById("70");
+    let G= document.getElementById("71");
+    let H= document.getElementById("72");
+    let J= document.getElementById("74");
+    let K= document.getElementById("75");
+    let L= document.getElementById("76");
+  //buttons
+    let a= document.getElementById("1");
+    let s= document.getElementById("2");
+    let d= document.getElementById("3");
+    let f= document.getElementById("4");
+    let g= document.getElementById("5");
+    let h= document.getElementById("6");
+    let j= document.getElementById("7");
+    let k= document.getElementById("8");
+    let l= document.getElementById("9");
+
+    document.addEventListener("keydown", (e)=>{
+        if(e.key=== "a"){
+            A.play();
+        }
+        else if(e.key=== "s"){
+            S.play();
+        }
+        else if(e.key=== "d"){
+             D.play();
+        }
+        else if(e.key=== "f"){
+             F.play();
+        }
+        else if(e.key=== "g"){
+             G.play();
+        }
+        else if(e.key=== "h"){
+             H.play();
+        }
+        else if(e.key=== "j"){
+            J.play();
+        }
+        else if(e.key=== "k"){
+            K.play();
+        }
+        else if(e.key=== "l"){
+            L.play();
+        }
+    });
+
+     document.addEventListener("click", (e)=>{
+        if(e.target=== a){
+            A.play();
+        }
+        else if(e.target=== s){
+            S.play();
+        }
+        else if(e.target=== d){
+             D.play();
+        }
+        else if(e.target=== f){
+             F.play();
+        }
+        else if(e.target=== g){
+             G.play();
+        }
+        else if(e.target=== h){
+             H.play();
+        }
+        else if(e.target=== j){
+            J.play();
+        }
+        else if(e.target=== k){
+            K.play();
+        }
+        else if(e.target=== l){
+            L.play();
+        }
+    }); 
+ </script>
+</body>
+</html>
